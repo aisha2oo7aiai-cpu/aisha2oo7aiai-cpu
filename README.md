@@ -1,4 +1,4 @@
-# aisha2oo7aiai-cpuA
+# aisha2oo7aiai-cpu
 # Hi there, I'm Aaisha 👋
 
 First-year B.Tech CSE (AI/ML) student building AI-powered web prototypes, consumer tools, and aesthetic digital experiences.
